@@ -1388,9 +1388,10 @@
     "2203343637",
     "2202492370",
     "2203769981",
-    "2204427097"
+    "2204427097",
+    "2208216676"
   ],
-  "LastSyncUtc": "2026-11-27T16:16:58.3158058Z",
+  "LastSyncUtc": "2026-12-03T06:27:27.6579324Z",
   "ProblemSolutions": {
     "rank-transform-of-an-array": [
       {
@@ -2596,6 +2597,18 @@
         "RuntimePercentile": 42.611799999999945,
         "MemoryDisplay": "133.6 MB",
         "MemoryPercentile": 12.498900000000017
+      }
+    ],
+    "smallest-string-with-swaps": [
+      {
+        "LangName": "cpp",
+        "LangVerboseName": "C\u002B\u002B",
+        "SubmissionId": 2208216676,
+        "Timestamp": 1796246222,
+        "RuntimeDisplay": "40 ms",
+        "RuntimePercentile": 49.28560000000001,
+        "MemoryDisplay": "55.6 MB",
+        "MemoryPercentile": 52.999699999999976
       }
     ]
   }
