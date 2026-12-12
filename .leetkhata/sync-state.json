@@ -1392,9 +1392,10 @@
     "2208216676",
     "2209206511",
     "2209874640",
-    "2213991499"
+    "2213991499",
+    "2215275606"
   ],
-  "LastSyncUtc": "2026-12-10T22:03:57.143089Z",
+  "LastSyncUtc": "2026-12-12T21:42:44.3548585Z",
   "ProblemSolutions": {
     "rank-transform-of-an-array": [
       {
@@ -2648,6 +2649,18 @@
         "RuntimePercentile": 52.54899999999993,
         "MemoryDisplay": "67.8 MB",
         "MemoryPercentile": 16.07739999999992
+      }
+    ],
+    "maximum-product-of-three-elements-after-one-replacement": [
+      {
+        "LangName": "python3",
+        "LangVerboseName": "Python3",
+        "SubmissionId": 2215275606,
+        "Timestamp": 1797064254,
+        "RuntimeDisplay": "93 ms",
+        "RuntimePercentile": 51.72339999999994,
+        "MemoryDisplay": "32 MB",
+        "MemoryPercentile": 36.55169999999998
       }
     ]
   }
