@@ -1394,9 +1394,10 @@
     "2209874640",
     "2213991499",
     "2215275606",
-    "2216428171"
+    "2216428171",
+    "2217601313"
   ],
-  "LastSyncUtc": "2026-12-13T20:59:48.6593976Z",
+  "LastSyncUtc": "2026-12-16T01:58:53.107519Z",
   "ProblemSolutions": {
     "rank-transform-of-an-array": [
       {
@@ -2674,6 +2675,18 @@
         "RuntimePercentile": 100,
         "MemoryDisplay": "8.1 MB",
         "MemoryPercentile": 49.378400000000006
+      }
+    ],
+    "find-all-groups-of-farmland": [
+      {
+        "LangName": "cpp",
+        "LangVerboseName": "C\u002B\u002B",
+        "SubmissionId": 2217601313,
+        "Timestamp": 1797332281,
+        "RuntimeDisplay": "18 ms",
+        "RuntimePercentile": 89.014,
+        "MemoryDisplay": "60.7 MB",
+        "MemoryPercentile": 90.7042
       }
     ]
   }
