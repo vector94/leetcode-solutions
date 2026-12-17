@@ -5,7 +5,7 @@ This repository contains all my accepted LeetCode submissions, organized by diff
 | Difficulty | Count |
 |------------|-------|
 | Easy       | 305 |
-| Medium     | 442 |
+| Medium     | 443 |
 | Hard       | 92 |
 
 Each solution includes the code and a README with problem metadata (topics, runtime, memory, submission link).
